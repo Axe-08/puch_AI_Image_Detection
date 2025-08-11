@@ -1,0 +1,11 @@
+# Core Framework
+Flask
+
+# Networking
+requests
+
+# AI/ML Dependencies
+Pillow
+torch
+torchvision
+transformers
